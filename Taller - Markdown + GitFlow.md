@@ -13,7 +13,7 @@ Durante el taller se trabajarán los siguientes conceptos:
 - Creación y edición de archivos Markdown (`.md`).
 - Organización de información mediante títulos, listas y tablas.
 - Control de versiones.
-- Uso de las ramas `master`, `develop` y `feature/*`.
+- Uso de las ramas `main`, `develop` y `feature/*`.
 - Trabajo colaborativo sobre un mismo repositorio.
 - Integración de cambios mediante Pull Requests.
 - Especificación básica de requerimientos funcionales.
@@ -145,12 +145,12 @@ Todos los integrantes deberán participar en el proceso de control de versiones.
 El equipo deberá utilizar obligatoriamente las siguientes ramas:
 
 ```text
-master
+main
 develop
 feature/*
 ```
 
-No se permite desarrollar directamente sobre `master`.
+No se permite desarrollar directamente sobre `main`.
 
 Cada requerimiento deberá trabajarse en una rama `feature/*` independiente.
 
@@ -179,10 +179,10 @@ El responsable de integración deberá:
 - Revisar los Pull Requests.
 - Coordinar la integración de las ramas `feature/*` hacia `develop`.
 - Verificar la consistencia del documento completo.
-- Gestionar la integración final de `develop` hacia `master`.
+- Gestionar la integración final de `develop` hacia `main`.
 - Apoyar la resolución de conflictos si estos aparecen.
 
-> El responsable de integración no debe modificar directamente en `master` el trabajo realizado por sus compañeros.
+> El responsable de integración no debe modificar directamente en `main` el trabajo realizado por sus compañeros.
 
 ---
 
@@ -278,12 +278,12 @@ Pregúntense:
 
 Antes de crear `develop` o cualquier rama `feature/*`, el equipo deberá preparar una **línea base inicial del proyecto**.
 
-La rama `master` no debe encontrarse vacía al iniciar el trabajo.
+La rama `main` no debe encontrarse vacía al iniciar el trabajo.
 
 El equipo deberá:
 
 1. Crear el repositorio.
-2. Verificar que exista la rama `master`.
+2. Verificar que exista la rama `main`.
 3. Crear la carpeta:
 
 ```text
@@ -404,7 +404,7 @@ docs/especificacion-requerimientos.md
 
 ---
 
-Una vez creada esta estructura, realizar un commit en `master`.
+Una vez creada esta estructura, realizar un commit en `main`.
 
 Commit sugerido:
 
@@ -414,7 +414,7 @@ docs(setup): crea estructura base de especificacion
 
 > En este momento todavía NO deben desarrollar los requerimientos.
 
-La rama `master` contiene solamente la estructura inicial acordada por el equipo.
+La rama `main` contiene solamente la estructura inicial acordada por el equipo.
 
 ---
 
@@ -425,7 +425,7 @@ El flujo que utilizaremos durante el taller será:
 ```text
                   feature/rf01
                  /
-master → develop ─ feature/rf02
+main → develop ─ feature/rf02
                  \
                   feature/rf03
                    \
@@ -435,20 +435,20 @@ master → develop ─ feature/rf02
 Posteriormente:
 
 ```text
-feature/* → develop → master
+feature/* → develop → main
 ```
 
 ---
 
 # 8. PASO 1 – Crear la rama `develop`
 
-Una vez que la estructura base se encuentre en `master`, el grupo deberá crear:
+Una vez que la estructura base se encuentre en `main`, el grupo deberá crear:
 
 ```text
 develop
 ```
 
-La rama `develop` debe crearse **a partir de `master`**.
+La rama `develop` debe crearse **a partir de `main`**.
 
 En adelante, esta será la rama utilizada para integrar el trabajo que está realizando el equipo.
 
@@ -471,7 +471,7 @@ Los nombres anteriores son únicamente un ejemplo.
 
 El equipo deberá identificar primero los requerimientos encontrados en el enunciado y establecer nombres adecuados para sus ramas.
 
-> Todas las ramas `feature/*` deben crearse desde `develop`, NO desde `master`.
+> Todas las ramas `feature/*` deben crearse desde `develop`, NO desde `main`.
 
 ---
 
@@ -708,7 +708,7 @@ Listar las ramas creadas.
 Ejemplo:
 
 ```md
-- master
+- main
 - develop
 - feature/rf01-...
 - feature/rf02-...
@@ -723,7 +723,7 @@ Explicar brevemente el flujo seguido por el grupo.
 Por ejemplo:
 
 ```text
-master
+main
    ↓
 develop
    ↓
@@ -731,7 +731,7 @@ feature/*
    ↓
 develop
    ↓
-master
+main
 ```
 
 No es necesario realizar una explicación extensa.
@@ -747,7 +747,7 @@ Indicar si durante la integración se presentaron conflictos y cómo fueron resu
 Cuando todos los requerimientos se encuentren integrados y revisados en `develop`, el responsable de integración deberá crear el Pull Request final:
 
 ```text
-develop → master
+develop → main
 ```
 
 Antes de aprobarlo, todo el equipo deberá verificar el documento.
@@ -757,11 +757,11 @@ Una vez aprobado:
 ```text
 feature/rf01 ─┐
 feature/rf02 ─┤
-feature/rf03 ─┼──→ develop ───→ master
+feature/rf03 ─┼──→ develop ───→ main
 feature/rf04 ─┘
 ```
 
-La versión encontrada en `master` representará la versión final y estable del entregable del taller.
+La versión encontrada en `main` representará la versión final y estable del entregable del taller.
 
 ---
 
@@ -780,12 +780,12 @@ repositorio/
 
 Además, en el historial del repositorio deberán poder identificarse:
 
-- La rama `master`.
+- La rama `main`.
 - La rama `develop`.
 - Las cuatro ramas `feature/*`.
 - Los commits realizados por los integrantes.
 - Los Pull Requests desde `feature/*` hacia `develop`.
-- El Pull Request final desde `develop` hacia `master`.
+- El Pull Request final desde `develop` hacia `main`.
 
 ---
 
@@ -800,10 +800,10 @@ Se verificará:
 | Markdown | Documento organizado mediante títulos, listas y tablas |
 | Análisis | Cuatro requerimientos identificados a partir del enunciado |
 | Especificación | Resumen, entradas, tipos de datos, reglas, salidas y resultado |
-| GitFlow | Uso de `master`, `develop` y `feature/*` |
+| GitFlow | Uso de `main`, `develop` y `feature/*` |
 | Trabajo individual | Commits y rama correspondiente a cada requerimiento |
 | Integración | Pull Requests desde las features hacia `develop` |
-| Versión final | Integración de `develop` hacia `master` |
+| Versión final | Integración de `develop` hacia `main` |
 | Trabajo colaborativo | Participación identificable de los integrantes |
 
 ---
@@ -812,7 +812,7 @@ Se verificará:
 
 Responder en grupo:
 
-1. ¿Qué diferencia encontraron entre trabajar directamente en `master` y trabajar mediante ramas `feature/*`?
+1. ¿Qué diferencia encontraron entre trabajar directamente en `main` y trabajar mediante ramas `feature/*`?
 2. ¿Cuál consideran que es el propósito de la rama `develop`?
 3. ¿Qué ventaja tiene que cada funcionalidad o cambio tenga su propia rama?
 4. ¿Qué podría ocurrir en un proyecto si todos los integrantes modificaran directamente la versión estable?
@@ -827,6 +827,6 @@ Una rama `feature/*` representa un cambio o trabajo específico.
 
 `develop` permite reunir y revisar el trabajo que se encuentra en construcción.
 
-`master` representa la versión estable que el equipo ha decidido consolidar.
+`main` representa la versión estable que el equipo ha decidido consolidar.
 
 El objetivo no es solamente lograr que todos los archivos estén en el repositorio, sino comprender **cómo se puede controlar e integrar el trabajo realizado por varias personas sobre un mismo producto**.
